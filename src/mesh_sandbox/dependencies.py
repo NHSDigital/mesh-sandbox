@@ -56,7 +56,7 @@ async def get_accepts_api_version(
 
 async def normalise_mailbox_id_path(
     mailbox_id: str = Path(
-        ..., title="mailbox_id", description="mailbox identifier", Example="MAILBOX01", min_length=1
+        ..., title="mailbox_id", description="mailbox identifier", example="MAILBOX01", min_length=1
     ),
 ):
     return mailbox_id.upper()
